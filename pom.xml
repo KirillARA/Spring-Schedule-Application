@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
-    <artifactId>Laba11PromProg</artifactId>
+    <artifactId>Spring Schedule Application</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>Laba 11 PromProg</name>
     <description>Laba 11 PromProg</description>
