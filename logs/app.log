@@ -1,0 +1,47 @@
+2026-03-01 15:16:58 - Starting Laba11PromProgApplication using Java 23 with PID 1080 (C:\Users\Пользователь\IdeaProjects\Laba 11 PromProg\target\classes started by Пользователь in C:\Users\Пользователь\IdeaProjects\Laba 11 PromProg)
+2026-03-01 15:16:58 - Running with Spring Boot v3.4.5, Spring v6.2.6
+2026-03-01 15:16:58 - No active profile set, falling back to 1 default profile: "default"
+2026-03-01 15:16:58 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-01 15:16:58 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-01 15:16:59 - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-01 15:16:59 - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-03-01 15:16:59 - Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.laba11promprog.repository.ClassRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-03-01 15:16:59 - Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.laba11promprog.repository.TeacherRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-03-01 15:16:59 - Finished Spring Data repository scanning in 56 ms. Found 0 JDBC repository interfaces.
+2026-03-01 15:16:59 - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-01 15:16:59 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-01 15:16:59 - Finished Spring Data repository scanning in 40 ms. Found 2 JPA repository interfaces.
+2026-03-01 15:17:00 - Tomcat initialized with port 8080 (http)
+2026-03-01 15:17:00 - Starting service [Tomcat]
+2026-03-01 15:17:00 - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-03-01 15:17:00 - Initializing Spring embedded WebApplicationContext
+2026-03-01 15:17:00 - Root WebApplicationContext: initialization completed in 2717 ms
+2026-03-01 15:17:01 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-01 15:17:01 - HHH000412: Hibernate ORM core version 6.6.13.Final
+2026-03-01 15:17:01 - HHH000026: Second-level cache disabled
+2026-03-01 15:17:01 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-01 15:17:02 - HikariPool-1 - Starting...
+2026-03-01 15:17:02 - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6dd1d27f
+2026-03-01 15:17:02 - HikariPool-1 - Start completed.
+2026-03-01 15:17:02 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.4
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-01 15:17:04 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-01 15:17:04 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-01 15:17:05 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-01 15:17:05 - Adding welcome page: class path resource [static/index.html]
+2026-03-01 15:17:05 - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-03-01 15:17:06 - LiveReload server is running on port 35729
+2026-03-01 15:17:06 - Tomcat started on port 8080 (http) with context path '/'
+2026-03-01 15:17:06 - No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-03-01 15:17:06 - Started Laba11PromProgApplication in 9.25 seconds (process running for 10.449)
+2026-03-01 15:17:19 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-01 15:17:19 - Initializing Servlet 'dispatcherServlet'
+2026-03-01 15:17:19 - Completed initialization in 3 ms
+2026-03-01 15:17:26 - Поступил GET-запрос: вывести преподавателей, проводящих занятия в Понедельник в аудитории A102
+2026-03-01 15:17:27 - Был выполнен GET-запрос на вывод преподавателей, работающих в Понедельник в A102

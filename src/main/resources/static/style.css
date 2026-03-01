@@ -1,0 +1,71 @@
+body {
+    background-color: #121212;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1, h2 {
+    color: #ff0000; /* насыщенный красный */
+}
+
+a, button {
+    background-color: #6a0dad; /* фиолетовый */
+    color: white;
+    padding: 10px 20px;
+    margin: 18px;
+    text-decoration: none;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+a:hover, button:hover {
+    background-color: #ff0000;
+}
+
+input {
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+.output {
+    white-space: pre-wrap;
+    background: #1e1e1e;
+    padding: 20px;
+    border:5px solid #333;
+    border-radius: 10px;
+    margin-top: 20px;
+    color: #fff;
+}
+.menu li {
+    margin-bottom: 40px; /* Увеличение расстояния между пунктами */
+}
+
+.info-display {
+    font-style: italic;
+    margin-top: 4px;
+    color: #555;
+}
+
+select {
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #1e1e1e;
+    color: #fff;
+    width: 80%;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Переместить первое занятие</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Переместить первое занятие в конец</h1>
+    <form onsubmit="move(event)">
+        <select id="day" required>
+            <option value="">Выберите день</option>
+            <option>Понедельник</option><option>Вторник</option><option>Среда</option>
+            <option>Четверг</option><option>Пятница</option><option>Суббота</option>
+        </select>
+        <button type="submit">Отправить</button>
+    </form>
+    <a href="index.html">← Назад</a>
+</div>
+
+<script>
+    function move(e){
+        e.preventDefault();
+        const day = document.getElementById('day').value;
+        fetch(`/api/schedule/move-first-to-last?day=${encodeURIComponent(day)}`,{method:'POST'})
+            .then(r=>r.text())
+            .then(t=>{ sessionStorage.setItem('result',t); location.href='result.html'; })
+            .catch(err=>{ sessionStorage.setItem('result','Ошибка: '+err); location.href='result.html'; });
+    }
+</script>
+</body>
+</html>

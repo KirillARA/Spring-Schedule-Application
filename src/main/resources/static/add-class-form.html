@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Добавить занятие – Данные</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Введите данные</h1>
+  <form onsubmit="submitForm(event)">
+    <select id="teacherId" required><option disabled selected>Загрузка преподавателей...</option></select><br>
+    <select id="subjectId" required><option disabled selected>Загрузка предметов...</option></select><br>
+    <select id="room" required>
+      <option value="">Аудитория</option>
+      <option>A101</option><option>A102</option><option>A103</option><option>A104</option>
+      <option>B201</option><option>B202</option><option>B203</option><option>B204</option><option>B205</option>
+      <option>C301</option><option>C302</option><option>D401</option><option>D402</option>
+    </select><br>
+    <button type="submit">Добавить</button>
+  </form>
+  <a href="add-class-time.html">← Назад</a>
+</div>
+
+<script src="scripts/add-class-form.js">
+
+</script>
+</body>
+</html>
